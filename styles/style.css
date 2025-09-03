@@ -1,0 +1,29 @@
+.container{
+    display:flex;
+    gap:2px;
+    
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    margin:4px;
+    padding: 4px;
+    width:200px;
+    height:200px;
+    background-color: blue;
+    border:1px solid black;
+}
+.box2{
+    margin:4px;
+    padding: 4px;
+    width:200px;
+    height:200px;
+    background-color: orange;
+    border:1px solid red;
+}
+@media (max-width:500px){
+    .container{
+        flex-direction: column;
+    }
+}
